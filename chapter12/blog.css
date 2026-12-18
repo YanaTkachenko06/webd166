@@ -1,0 +1,117 @@
+/* Shared, accessible styles for Chapter 12 examples. */
+:root {
+    color-scheme: light;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f8fc;
+    color: #172b45;
+    margin: 0;
+}
+
+main {
+    width: min(100% - 2rem, 46rem);
+    margin: 2.5rem auto;
+    padding: 1.5rem;
+    background: white;
+    border: 1px solid #dce4ed;
+    border-radius: 0.75rem;
+}
+
+h1 {
+    line-height: 1.2;
+}
+
+a {
+    color: #064a9a;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #e0a11b;
+    outline-offset: 3px;
+}
+
+label {
+    display: block;
+    font-weight: 650;
+    margin-block: 1rem 0.3rem;
+}
+
+input[type="text"],
+textarea {
+    display: block;
+    width: 100%;
+    font: inherit;
+    color: inherit;
+    padding: 0.65rem;
+    border: 1px solid #687e94;
+    border-radius: 0.35rem;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 8rem;
+}
+
+button {
+    font: inherit;
+    background: #07539e;
+    color: white;
+    padding: 0.6rem 1rem;
+    border: 0;
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+button.danger {
+    background: #a22124;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 1.3rem;
+}
+
+.notice {
+    padding: 0.7rem 0.9rem;
+    border-left: 4px solid #226f40;
+    background: #edf9ef;
+}
+
+.error {
+    padding: 0.7rem 0.9rem;
+    border-left: 4px solid #b3242d;
+    background: #fff0f0;
+}
+
+article {
+    border-top: 1px solid #dce4ed;
+    padding: 1rem 0;
+}
+
+article h2 {
+    margin-bottom: 0.2rem;
+    overflow-wrap: anywhere;
+}
+
+.entry-text {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+small,
+time {
+    color: #4b6077;
+}
