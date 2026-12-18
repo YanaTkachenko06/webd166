@@ -1,0 +1,61 @@
+Chapter 13 Final Project
+Name: Yana Tkachenko
+GitHub Repository URL: https://github.com/YanaTkachenko06/webd166
+
+Database
+The project uses the myquotes database and the quotes table. The original
+database/webd166_final_quotes.sql file contains five sample quotations,
+including three favorites. The connection uses mysqli_connect(), and the
+add, edit, and delete pages use prepared statements. A matching sample
+myquotes.sql file is included.
+
+Variables
+I assigned my full name to $name in includes/functions.php. The shared
+footer uses escape_html($name) to display it safely.
+
+Code comments
+I added comments to functions.php, index.php, add_quote.php, edit_quote.php,
+footer.html, and view_favorites.php describing the changes.
+
+Strings
+I used preg_replace('/BADWORD/i', '*******', $quote) on both the add and
+edit pages before the prepared statement saves the quote. The i modifier
+makes it case-insensitive.
+
+Control structures
+The footer uses if/else and is_administrator() to display either the four
+administrator links or the Login link. The existing administrator session
+checks protect the add, edit, and delete pages.
+
+Arrays
+I used a while loop with mysqli_fetch_assoc() to add each favorite quote
+row to the two-dimensional $results array. Then a foreach loop displays
+the quotation and source in a table with escaped values.
+
+Cookies and sessions
+The webd166 cookie has the value YANA WAS HERE and expires after one hour.
+It is set using setcookie() before the header template is included.
+Administrator access uses a session variable, not this cookie. The login
+and logout scripts regenerate the session ID.
+
+Functions
+I used date('Y') in the shared footer so the copyright year updates
+automatically.
+
+Problem and solution
+The starter favorites page had the query and table structure, but did
+not fill the results array or display its rows. I completed both loops
+and used escape_html() to keep quotation text safe when it is displayed.
+
+Testing
+Code review confirmed that the word filter is before the database write,
+the cookie is set before HTML output, and the favorites table has both
+the retrieval and display loops. The database scripts contain five
+quotations. Runtime testing in XAMPP and the final phpMyAdmin export remain
+to be completed. The included myquotes.sql is a sample script.
+
+What I learned
+This project shows how separate PHP pages can reuse functions, templates,
+and a database connection. It also shows why prepared statements are
+useful when saving user input and why cookies and sessions serve
+different purposes.

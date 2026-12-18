@@ -1,0 +1,21 @@
+<?php
+// Chapter 13: Shared footer and administrator navigation.
+// Show the correct links for the session and display my name and the current year.
+?>
+</main>
+<footer class="site-footer">
+    <nav aria-label="Account navigation">
+    <?php if (is_administrator()): ?>
+        <a href="add_quote.php">Add Quote</a>
+        <a href="view_quotes.php">View All Quotes</a>
+        <a href="view_favorites.php">View Favorites</a>
+        <a href="logout.php">Logout</a>
+    <?php else: ?>
+        <a href="login.php">Login</a>
+    <?php endif; ?>
+    </nav>
+    <p>Content &copy; <?= date('Y') ?> <?= escape_html($name) ?></p>
+</footer>
+</div>
+</body>
+</html>

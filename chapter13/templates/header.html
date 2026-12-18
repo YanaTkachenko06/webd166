@@ -1,0 +1,17 @@
+<?php
+// Chapter 13: Shared HTML header. PHP processes this included .html template.
+require_once __DIR__ . '/../includes/functions.php';
+?>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title><?= escape_html(defined('TITLE') ? TITLE : 'My Site of Quotes') ?></title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="container">
+<header class="site-header"><h1>My Site of Quotes</h1>
+<nav aria-label="Main navigation"><a href="index.php">Home</a> <a href="index.php?random=1">Random Quote</a> <a href="index.php?favorite=1">Random Favorite</a></nav></header>
+<main id="main-content">
